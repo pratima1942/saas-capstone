@@ -1,0 +1,13 @@
+# Python, Jupyter & BI temp files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pbix.bak
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
